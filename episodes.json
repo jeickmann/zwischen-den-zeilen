@@ -45,15 +45,6 @@
     "seconds": 495
   },
   {
-    "guid": "zwischen-den-zeilen-06-bauplan",
-    "file": "zwischen-den-zeilen-06-bauplan.mp3",
-    "title": "Folge 6: Der Bauplan einer Geschichte",
-    "description": "Die Nachtfähre bekommt einen Bauplan in drei Teilen – und eine tickende Uhr. Was wir mitnehmen: 1) Szenen mit „deshalb“ und „aber“ verbinden, nicht mit „und dann“. 2) Eine tickende Uhr macht jede Szene spannender. 3) Drei Teile: In jedem steht mehr auf dem Spiel als im vorigen, und am Ende jedes Teils fällt eine Tür zu. 4) Ein Bauplan ist ein Gerüst, kein Käfig. Dazu: wie George Lucas nach vielen Entwürfen auf Joseph Campbells Heldenreise stieß.",
-    "pubdate": 1797606371,
-    "bytes": 8020261,
-    "seconds": 501
-  },
-  {
     "guid": "zwischen-den-zeilen-07-erster-satz",
     "file": "zwischen-den-zeilen-07-erster-satz.mp3",
     "title": "Folge 7: Der erste Satz",
@@ -88,5 +79,14 @@
     "pubdate": 1797607020,
     "bytes": 8108451,
     "seconds": 507
+  },
+  {
+    "guid": "zwischen-den-zeilen-06-bauplan",
+    "file": "zwischen-den-zeilen-06-bauplan.mp3",
+    "title": "Folge 6: Der Bauplan einer Geschichte",
+    "description": "Die Nachtfähre bekommt einen Bauplan in drei Teilen – und eine tickende Uhr. Was wir mitnehmen: 1) Szenen mit „deshalb“ und „aber“ verbinden, nicht mit „und dann“. 2) Eine tickende Uhr macht jede Szene spannender. 3) Drei Teile: In jedem steht mehr auf dem Spiel als im vorigen, und am Ende jedes Teils fällt eine Tür zu. 4) Ein Bauplan ist ein Gerüst, kein Käfig. Dazu: wie George Lucas nach vielen Entwürfen auf Joseph Campbells Heldenreise stieß.",
+    "pubdate": 1797606371,
+    "bytes": 7900725,
+    "seconds": 494
   }
 ]
